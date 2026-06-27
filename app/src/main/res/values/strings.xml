@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Farmer Market</string>
+    <string-array name="roles">
+        <item>Buyer</item>
+        <item>Farmer</item>
+    </string-array>
+</resources>
