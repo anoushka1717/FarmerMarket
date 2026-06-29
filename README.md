@@ -103,7 +103,7 @@ This project is licensed under the MIT License.
 
 ## Author
 
-**Raghavarthini**
+**Raghavarthini** and
 **Anoushka**
 
 ---
